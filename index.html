@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#122c38" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <title>CelularTestStatistic</title>
+    <link rel="icon" href="icon.svg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="bar">
+        <img src="icon.svg" alt="" width="37" height="37" /><strong
+          >CelularTestStatistic</strong
+        ><button id="help" aria-label="Quick guide">?</button>
+      </div>
+    </header>
+    <main>
+      <div class="status">
+        <span id="engine" role="status">Loading Python…</span
+        ><button id="restart" hidden>Retry</button><span>v1.0.0</span>
+      </div>
+      <section id="home">
+        <h1>Statistical tests</h1>
+        <p>100 procedures · Calculated on this device</p>
+        <input
+          id="search"
+          type="search"
+          placeholder="Search by name or number"
+          aria-label="Search tests"
+        />
+        <div class="filters">
+          <select id="group" aria-label="Test family">
+            <option value="-1">All families</option></select
+          ><button id="stars">☆ Saved</button>
+        </div>
+        <div id="list"></div>
+      </section>
+      <section id="task" hidden>
+        <button id="back">‹ All tests</button>
+        <div id="tag"></div>
+        <h1 id="title"></h1>
+        <p id="note"></p>
+        <div class="row">
+          <button id="example">Load example</button
+          ><button id="clear">Clear inputs</button>
+        </div>
+        <div id="fields"></div>
+        <div class="panel">
+          <strong>Number format</strong>
+          <div class="row">
+            <select id="mode" aria-label="Number format">
+              <option value="standard">Standard</option>
+              <option value="fixed">Fixed</option>
+              <option value="scientific">Scientific</option>
+              <option value="engineering">Engineering</option></select
+            ><label id="precision" hidden
+              >Places
+              <select id="places"></select
+            ></label>
+          </div>
+        </div>
+        <div id="error" role="alert" hidden></div>
+        <button id="run" class="primary" disabled>Loading Python…</button>
+        <button id="stop" hidden>Cancel calculation</button>
+        <section class="panel" id="answer" hidden aria-live="polite">
+          <div class="row">
+            <h2>Results</h2>
+            <button id="copyResult">Copy results</button>
+          </div>
+          <div id="numbers"></div>
+          <details>
+            <summary>Unrounded output</summary>
+            <pre id="raw"></pre>
+          </details>
+          <button id="save">Save analysis · JSON</button>
+        </section>
+      </section>
+      <footer>
+        Experimental software · Check assumptions before interpreting results.
+        <a
+          href="https://github.com/paamjr1967/CelularTestStatistic/blob/main/Manual.md"
+          target="_blank"
+          rel="noopener"
+          >User manual ↗</a
+        >
+      </footer>
+    </main>
+    <dialog id="pasteBox">
+      <h2 id="pasteTitle">Paste data</h2>
+      <p>
+        One row per line. Use tabs, spaces or semicolons between values. No
+        headers or thousands separators.
+      </p>
+      <label
+        >Separator
+        <select id="delimiter">
+          <option value="auto">Tabs / spaces / semicolons</option>
+          <option value="csv">Comma (CSV, decimal point)</option>
+        </select></label
+      ><textarea
+        id="clip"
+        rows="7"
+        placeholder="Paste here or press Ctrl+V"
+        spellcheck="false"
+      ></textarea>
+      <p id="pasteError" role="alert"></p>
+      <div class="row">
+        <button id="cancel">Cancel</button
+        ><button id="apply" class="primary">Replace data</button>
+      </div>
+    </dialog>
+    <dialog id="guide">
+      <h2>Quick guide</h2>
+      <p>
+        Find a test, then enter observations or load a synthetic example. Use a
+        dot or comma for decimals. Use a tab, space or semicolon between values.
+      </p>
+      <p>
+        Tap a cell to edit. Use ± for the sign and E for exponents. Paste a
+        rectangular block directly into a grid or use Paste to replace it. Copy
+        exports tab-separated values.
+      </p>
+      <p>
+        Format changes affect results only. Inputs stay in this tab until it
+        closes or reloads. The first load requires internet access. For long
+        calculations keep this page open.
+      </p>
+      <button class="primary" id="dismiss">Got it</button>
+    </dialog>
+    <div id="toast" role="status" hidden></div>
+    <script src="menu.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
