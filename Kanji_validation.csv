@@ -1,0 +1,101 @@
+id,start_page,method,source,field,printed,reference,observed,scaled_error,p_reference,p_observed,p_error,conditional_p48,check,book,decision,notes
+1,21,normal_mean,moments,statistic,1.8,1.7999999999999998,1.799999999999999,4.934324553889585e-16,0.07186063822585168,0.07186063822585179,1.1102230246251565e-16,,PASS,within,,
+2,23,normal_equal,moments,statistic,-0.833,-0.8330440819160014,-0.833044081916001,4.440892098500626e-16,0.40481986840109685,0.40481986840109696,1.1102230246251565e-16,,PASS,within,,
+3,25,normal_unequal,moments,statistic,2.98,2.9778469753464165,2.977846975345824,1.9894071483343e-13,0.002902808730781976,0.002902808730787579,5.603156827405087e-15,,PASS,within,,
+4,26,proportion,input,statistic,-2.1,-2.0,-2.0,0.0,0.04550026389635843,0.0455002638963584,2.7755575615628914e-17,,PASS,outside,,Null variance 25. The sample variance convention alone does not explain the printed value.
+5,27,proportions,adapted,statistic,-6.93,-6.948248270468341,-6.948248270468341,0.0,3.698497184371348e-12,3.698497184371315e-12,3.311953624479896e-26,,PASS,adaptation,,Nearest integer counts implied by reported rates. Pooled variance.
+6,28,poisson_rates,input,statistic,2.40,2.4016300728032642,2.4016300728032665,9.245578969031368e-16,0.01632220507864757,0.01632220507864746,1.1102230246251565e-16,,PASS,within,,Full precision rates.
+7,29,student,moments,statistic,-2.7,-2.7,-2.700000000000001,3.289549702593056e-16,0.02707403504796564,0.02707403504796584,1.97758476261356e-16,,PASS,within,,
+8,31,pooled,moments,statistic,.798,0.7977160084385092,0.7977160084385079,1.3322676295501878e-15,0.43356171268956584,0.4335617126895711,5.2735593669694936e-15,,PASS,within,,
+9,33,welch,moments,statistic,5.72,5.717153949680191,5.717153949680191,0.0,0.00029255157560142985,0.00029255157560143343,3.577867169202165e-18,,PASS,within,,
+10,35,paired_t,moments,statistic,-.11,-0.1090440572471855,-0.10904405724718541,8.326672684688674e-17,0.915560099175292,0.9155600991752968,4.773959005888173e-15,,PASS,within,,
+11,37,slope,moments,statistic,6.86,6.851707994539627,6.851707994539636,1.2962876123850384e-15,4.4491626006828025e-05,4.449162600682821e-05,1.8295911660692887e-19,,PASS,outside,,Correlation from uncentred sums. Scale-free slope t.
+12,39,correlation,moments,statistic,1.35,1.351041058946397,1.351041058946397,0.0,0.19547935193696842,0.1954793519369707,2.275957200481571e-15,,PASS,within,,
+13,40,fisher_z,input,statistic,1.94,1.9414032906992431,1.9414032906992424,3.4311975155618994e-16,0.05220937947432168,0.052209379474321714,3.469446951953614e-17,,PASS,within,,
+14,42,correlations,input,statistic,.8985,0.898322685179623,0.8983226851796232,2.220446049250313e-16,0.3690135418201544,0.3690135418201542,1.6653345369377348e-16,,PASS,outside,,
+15,44,variance,moments,statistic,32.0,32.0,32.0,0.0,0.2539853401326888,0.25398534013268886,5.551115123125783e-17,,PASS,within,,
+16,45,variance_ratio,moments,statistic,4.14,4.137931034482759,4.137931034482758,2.146431180941969e-16,0.27194570843193727,0.27194570843193777,4.996003610813204e-16,,PASS,within,,Larger variance first.
+17,46,paired_variances,moments,statistic,.796,0.7968480596554783,0.7968480596554784,1.1102230246251565e-16,0.05771395380272917,0.05771395380272919,1.3877787807814457e-17,,PASS,outside,,Ratio and correlation as printed.
+18,48,hotelling,moments,statistic,3.60,3.5964281625643957,3.5964281625643966,2.4696125698971807e-16,0.08532630617088019,0.08532630617088056,3.7470027081099033e-16,,PASS,within,,Pooled scatter and mean difference. F scale.
+19,50,discriminant,input,statistic.0,2.515,2.515,2.515000000000004,1.5891860392248761e-15,,,,,PASS,within,,Absolute distance to group A.
+20,51,cumulants,moments,statistic,.449,0.44867718127511796,0.4486771812751703,5.234701561107613e-14,0.7990445395614278,0.799044539561407,2.0872192862952943e-14,,PASS,within,,Example A. Integer solution to four power sums.
+21,54,dixon,input,statistic,.882,0.8816568047337278,0.8816568047337278,0.0,,,,,PASS,within,,
+22,55,anova,moments,statistic,37,37.0830223880597,37.08302238805965,1.3412604555992733e-15,4.511636252467396e-05,4.5116362524674715e-05,7.521652571618187e-19,,PASS,within,,Between and total sums of squares.
+23,57,paired_proportions,input,statistic,1.23,1.2276996280897028,1.2276996280897026,1.8086232156845407e-16,0.2195597461121172,0.21955974611211726,5.551115123125783e-17,,PASS,within,,
+24,59,variance_upper,moments,statistic,32,32.0,32.0,0.0,0.1269926700663444,0.12699267006634443,2.7755575615628914e-17,,PASS,within,,
+25,60,poisson_counts,input,statistic,3.25,3.25,3.25,0.0,0.02127075195312448,0.021270751953125,5.204170427930421e-16,,PASS,within,,
+26,61,overall_mean,moments,statistic,2.01,2.012819944106818,2.012819944106818,0.0,0.21518859445121205,0.21518859445121313,1.0824674490095276e-15,,PASS,within,,Part b. Uses six printed means.
+27,63,contrast,adapted,statistic,.646,0.5383094414236282,0.5383094414236234,4.884981308350689e-15,0.4818085819508159,0.4818085819508214,5.495603971894525e-15,,PASS,adaptation,,"First contrast. Balanced API uses 4 per group in place of 6,4,2. Original F = .055^2/(MS*(1/6+1/4))."
+28,65,tukey,moments,statistic.2.4,35.8,35.80000000000007,35.80000000000007,0.0,,,,,PASS,within,,Largest mean difference.
+29,67,link_wallace,moments,statistic,1.47,1.4705882352941178,1.4705882352941178,0.0,,,,,PASS,within,,Ranges and means.
+30,69,dunnett,moments,statistic.0,2.72,3.5074558554684487,3.5074558554684487,0.0,,,,,PASS,outside,,First control contrast. Residual df 45 versus printed divisor 27.
+31,71,bartlett,moments,statistic,1.131,0.9460998879420897,0.9460998879420903,6.661338147750939e-16,0.8142909612951468,0.8142909612951467,1.1102230246251565e-16,,PASS,other scale/model,,Corrected Bartlett statistic versus raw M.
+32,73,hartley,moments,statistic,2.59,2.5907142857142857,2.5907142857142866,3.4283148265237807e-16,,,,,PASS,within,,
+33,74,range_sd,moments,statistic,2.15,2.1495120550956535,2.1495120550956535,0.0,,,,,PASS,within,,First sample. Range and variance.
+34,75,cochran_c,moments,statistic,.302,0.30177514792899407,0.301775147928994,5.551115123125783e-17,,,,,PASS,within,,
+35,76,ks_one,adapted,statistic,.332,0.44889780154486036,0.44889780154486036,0.0,,,,,PASS,other scale/model,,"Two empirical step limits versus right limits only. Discrete grid, continuous KS probability inapplicable."
+36,78,ks_two,input,statistic,.053,0.6,0.6,0.0,,,,,PASS,other scale/model,,Empirical counts at common thresholds versus cumulative shares of values.
+37,79,goodness,input,statistic,5.0,5.0,5.0,0.0,0.4158801869955079,0.41588018699550794,5.551115123125783e-17,,PASS,within,,
+38,81,uniform_counts,input,statistic,13.6,9.25925925925926,9.25925925925926,0.0,0.02603528819629893,0.026035288196298963,3.469446951953614e-17,,PASS,outside,,Mean 54/4=13.5. Printed mean 11.
+39,83,fisher_exact,input,p,.156,0.21079553102705614,0.21079553102705614,0.0,,,,,PASS,other scale/model,,Two-sided Fisher p. Right tail 0.1557410.
+40,85,yates,input,statistic,4.79,3.8106733268356074,3.8106733268356074,0.0,0.05092697425720003,0.05092697425720025,2.1510571102112408e-16,,PASS,other scale/model,,Yates versus n-1 multiplier.
+41,86,k_by_two,input,statistic,5.495,5.495424836601307,5.495424836601307,0.0,0.0640742688079107,0.0640742688079107,0.0,,PASS,within,,
+42,88,cochran_q,moments,statistic,12.51,12.512195121951219,12.512195121951219,0.0,0.005819550007265327,0.0058195500072653296,2.6020852139652106e-18,,PASS,within,,Column sums and second moment of row totals.
+43,89,two_by_k,input,statistic,4.84,4.8443937932848256,4.844393793284825,1.8334149897791038e-16,0.08872648028313898,0.088726480283139,1.3877787807814457e-17,,PASS,within,,
+44,91,independence,input,statistic,10.67,10.712198008709638,10.712198008709638,0.0,0.004719280137040844,0.004719280137040844,0.0,,PASS,outside,,
+45,93,one_sign,input,statistic,4,5.0,5.0,0.0,1,1.0,0.0,,PASS,other scale/model,,Positive count versus smaller count. Units of .01.
+46,94,paired_sign,input,statistic,3,3.0,3.0,0.0,0.34375,0.34375,0.0,,PASS,within,,Units of .01.
+47,95,signed_rank,input,statistic,17,17.0,17.0,0.0,0.5703125,0.5703125,0.0,,PASS,within,,Integer hundredths preserve ties.
+48,96,paired_signed_rank,moments,statistic,11,11.0,11.0,0.0,0.015586841140572289,0.015586841140572275,1.3877787807814457e-17,0.013671875,PASS,within,,"Scaled paired differences. Normal approximation with ties. Original binary64 pairs give T=10, p=0.01290939789. Exact conditional p in extra column."
+49,97,inversion,input,statistic,21,21.0,21.0,0.0,0.09523809523809523,0.09523809523809523,0.0,,PASS,within,,First group U. Complement 4.
+50,98,median_two,moments,statistic,.53,1.2,1.2,0.0,0.27332167829229814,0.273321678292295,3.164135620181696e-15,,PASS,other scale/model,,Uncorrected versus continuity corrected.
+51,99,median_k,adapted,statistic,.2041,0.2030778342668075,0.20307783426680753,2.7755575615628914e-17,0.9951809495996319,0.9951809495996318,1.1102230246251565e-16,,PASS,adaptation,,Added 25 median ties to realize the table. Ties then omitted.
+52,101,rank_sum,input,statistic,77,77.0,77.0,0.0,,,,,PASS,within,,
+53,102,siegel_tukey,adapted,statistic,134,134.0,134.0,0.0,,,,,PASS,adaptation,,Rx. Distinct positions break ties in printed order.
+54,104,kruskal,input,statistic,2.15,2.154668674698795,2.1546686746987915,1.6488445395425545e-15,0.3405019803684592,0.34050198036845974,5.551115123125783e-16,,PASS,other scale/model,,Tie correction versus uncorrected H.
+55,106,rank_range,input,statistic,37,37.0,37.0,0.0,,,,,PASS,within,,
+56,107,rank_max,input,statistic,58,58.0,58.0,0.0,,,,,PASS,within,,
+57,108,steel,adapted,statistic,69.5,35.5,35.5,0.0,,,,,PASS,other scale/model,,First pair only. Centred U versus control rank sum.
+58,109,spearman,moments,statistic,-2.82,0.8909090909090909,0.8909090909090911,2.220446049250313e-16,0.00023345817037873098,0.0002334581703787316,6.2341624917916505e-19,,PASS,other scale/model,,Rank differences with squared sum 24. Rho versus signed Z.
+59,110,kendall,input,statistic,33,0.7820743005880014,0.7820743005880014,0.0,,,,,PASS,other scale/model,,Tau-b versus unnormalised S.
+60,112,sequential_mean,input,n,7,7.0,7.0,0.0,,,,,PASS,within,H0,Stopping index.
+61,114,sequential_sd,adapted,lower_limit,8.37,9.642601307024474,9.642601307024457,1.8421967090003026e-15,,,,,PASS,adaptation,continue,Lower sum-of-squares boundary at step 10. Natural logs.
+62,116,sequential_binary,input,n,21,19.0,19.0,0.0,,,,,PASS,no replay,continue,Only 19 outcomes printed. n is the observed prefix length if no boundary is crossed.
+63,118,adjacency,moments,statistic,1.20,0.3989757808534655,0.3989757808534653,2.220446049250313e-16,,,,,PASS,other scale/model,,Constructed from both sums of squares. Output 1-D/2 versus D.
+64,120,serial,input,statistic,.585,0.5546234415043547,0.5546234415043547,0.0,,,,,PASS,outside,,Open lag pairs with n/(n-1) scaling as in method. Example gives a different product sum.
+65,121,turning_points,input,statistic,9,10.0,10.0,0.0,,,,,PASS,outside,,Hundredths. Includes the peak at position 18.
+66,122,increase_count,probe,statistic,16,13.0,13.0,0.0,,,,,PASS,no replay,,S1 count only. Independent artificial ordering.
+67,123,difference_runs,probe,statistic,7,17.0,17.0,0.0,,,,,PASS,no replay,,List A count only. Independent artificial ordering.
+68,124,pooled_runs,input,statistic,11,11.0,11.0,0.0,,,,,PASS,within,,
+69,126,median_runs,input,statistic,11,11.0,11.0,0.0,,,,,PASS,within,,Sample B.
+70,128,sign_positions,input,statistic,29,44.0,44.0,0.0,,,,,PASS,other scale/model,,Positive positions versus reflected negative sum.
+71,129,trend,input,statistic,.771,0.7714285714285715,0.7714285714285714,1.1102230246251565e-16,6.812469391416905e-05,6.812469391417078e-05,1.734723475976807e-18,,PASS,within,,
+72,130,wilcoxon_wilcox,input,statistic,25,25.0,25.0,0.0,,,,,PASS,within,,
+73,131,friedman,input,statistic,12.51,11.275862068965516,11.275862068965502,1.2602898677090464e-15,0.010323988751499105,0.010323988751499171,6.591949208711867e-17,,PASS,outside,,"Within-row re-ranking, including row 3. Tie sizes determined from rows."
+74,133,concordance,input,statistic,.60,0.2134680134680135,0.21346801346801353,2.7755575615628914e-17,0.7633216559996681,0.7633216559996678,2.220446049250313e-16,,PASS,other scale/model,,Kendall W versus F.
+75,135,cdf_bins,moments,statistic,4.0,4.0,4.0,0.0,0.9114125268316794,0.9114125268316792,2.220446049250313e-16,,PASS,within,,Unit CDF bin centres repeated by frequency.
+76,137,multinomial,input,statistic,5.18,5.178554778554778,5.178554778554778,0.0,0.26946237969071385,0.2694623796907138,5.551115123125783e-17,,PASS,within,,
+77,139,nonadditivity,input,statistic,.2236,7.898851854002043,7.898851854002063,2.5862117723796466e-15,0.037526574799759994,0.037526574799760036,4.163336342344337e-17,,PASS,outside,,Fit squared added to the additive model. Uses means and residual df 5.
+78,142,two_way,input,A.statistic,1.25,1.2655737704916363,1.2655737704918013,1.303591661789964e-13,0.2982815905777645,0.2982815905777223,4.218847493575595e-14,,PASS,outside,,Factor A. Raw observations.
+79,145,additive,adapted,A.statistic,109.58,49.57424931078162,49.57424931078162,0.0,0.001503814128301595,0.0015038141283016007,5.637851296924623e-18,,PASS,other scale/model,,Equal weight additive analysis of cell means versus unbalanced adjusted A.
+80,148,nested,moments,A.statistic,6.47,6.466339155749388,6.466339155749621,3.59867833029653e-14,0.01565122799419484,0.01565122799419343,1.412064909445121e-15,,PASS,within,,School F from teacher totals.
+81,151,regression,input,statistic,24,24.0,24.000000000000032,1.3322676295501878e-15,0.008049893100837693,0.0080498931008377,6.938893903907228e-18,,PASS,within,,Predictor coded by level.
+82,153,lack_of_fit,input,statistic,105.80,1.8135338345864298,1.8135338345864322,1.3468128399889192e-15,0.2241192434427426,0.22411924344274375,1.1657341758564144e-15,,PASS,other scale/model,,Lack of fit versus slope test. Different null hypotheses.
+83,155,event_lag,input,statistic,2.20,2.100529033891753,2.1005290338917537,4.228355834980075e-16,0.03568232934330236,0.035682329343302246,1.1102230246251565e-16,,PASS,other scale/model,,Marginal proportions computed on 11 lag pairs versus full sequence.
+84,156,compare_logits,input,statistic,1.493,1.4933785358827734,1.4933785358827738,2.973721659843935e-16,0.13533812821833027,0.13533812821833013,1.3877787807814457e-16,,PASS,within,,
+85,158,multiple_regression,moments,statistic,334.35,334.35075168481075,334.35075168481075,0.0,6.641545519992198e-12,6.641545519992303e-12,1.050131637030211e-25,,PASS,within,,Orthogonal predictors and residual scaled to the reported mean squares.
+86,160,random_nested,moments,level_1.statistic,1.279,1.2786516853932586,1.2786516853932588,1.7365527098706313e-16,0.3966301498315413,0.39663014983154127,5.551115123125783e-17,,PASS,within,,Level 1.
+87,161,mixed_two_way,input,A.statistic,3.78,3.7839734226880544,3.7839734226880872,8.68468085210803e-15,0.059757848963554745,0.0597578489635542,5.48172618408671e-16,,PASS,within,,Columns as A. Interaction denominator.
+88,164,uniform_centre,input,statistic,-4.2809,1.2643261878939154,1.2643261878939154,0.0,0.5904900000000001,0.5904900000000001,0.0,,PASS,other scale/model,,Range .9 from the sample versus .7. Opposite log sign.
+89,165,exponential_rate,adapted,critical_sum,.36,0.35536151069866184,0.35536151069866206,2.220446049250313e-16,,,,,PASS,adaptation,,Critical sum at 5 percent by inversion of the application probability.
+90,166,bernoulli_sprt,probe,n,,3.0,3.0,0.0,,,,,PASS,no replay,H1,Plan only. Stopping time for successive successes.
+91,168,normal_ratio_sprt,probe,n,,8.0,8.0,0.0,,,,,PASS,no replay,H1,Limits only. Sign likelihood for positive observations.
+92,169,durbin_watson,probe,statistic,.4765,3.725974025974026,3.725974025974026,0.0,,,,,PASS,no replay,,Series truncated in print. Synthetic zero-mean residuals.
+93,171,duckworth,input,statistic,5,5.0,5.0,0.0,,,,,PASS,within,,
+94,172,model_fit,input,statistic,4.47,4.466666666666683,4.466666666666667,3.579226467448253e-15,0.3465182692991232,0.34651826929912527,2.0539125955565396e-15,,PASS,within,,
+95,174,v_test,input,statistic,3.885,3.9030765896752695,3.903076589675271,3.4133781362999867e-16,4.748881567051838e-05,4.7488815670517996e-05,3.8624702394796095e-19,,PASS,outside,,Direct projection without rounding mean direction.
+96,176,watson_one,input,statistic,.1361,0.13612891737891708,0.13612891737891739,3.0531133177191805e-16,,,,,PASS,within,,
+97,177,watson_two,moments,statistic,.261,0.26087962962962963,0.2608796296296296,5.551115123125783e-17,,,,,PASS,within,,Compatible ordering. Uses all 18 steps.
+98,178,watson_williams,moments,statistic,8.432,8.594098773210773,8.594098773210773,0.0,0.008915564244180116,0.008915564244180274,1.5785983631388945e-16,,PASS,other scale/model,,From C and S. Continuous correction versus g=1 and rounded lengths.
+99,180,mardia_watson_wheeler,moments,statistic,3.618,3.015028323958245,3.015028323958245,0.0,0.22145980749222544,0.22145980749222544,0.0,,PASS,other scale/model,,Pooled ranks. Chi-square scale versus squared length B.
+100,182,harrison_kanji_gadsden,input,statistic,1.628,1.466596634366546,1.4665966343668515,2.0832815868884725e-13,0.2129349769801846,0.21293497698008876,9.584000260076664e-14,,PASS,outside,,Printed beta supplied explicitly. Raw degree values converted to radians. Resultant 247.078616 versus printed 238.550.
